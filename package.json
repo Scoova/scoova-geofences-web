@@ -1,0 +1,53 @@
+{
+  "name": "@scoova/geofences",
+  "version": "1.0.0",
+  "description": "Geofences client for the Scoova platform — stored named polygons + point-in-polygon checks. Use it for service-area gating, no-parking zones, depot perimeters.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.mts",
+        "default": "./dist/index.mjs"
+      },
+      "require": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      }
+    }
+  },
+  "files": [
+    "dist/",
+    "src/",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "license": "Apache-2.0",
+  "author": "Scoova <info@scoo-va.info>",
+  "homepage": "https://github.com/Scoova/scoova-geofences-web",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Scoova/scoova-geofences-web.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Scoova/scoova-geofences-web/issues"
+  },
+  "keywords": [
+    "scoova",
+    "geofence",
+    "geofences",
+    "polygon",
+    "point-in-polygon",
+    "geofencing"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  }
+}
