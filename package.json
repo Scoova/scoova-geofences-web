@@ -1,6 +1,6 @@
 {
   "name": "@scoova/geofences",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Geofences client for the Scoova platform \u2014 stored named polygons + point-in-polygon checks. Use it for service-area gating, no-parking zones, depot perimeters.",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
